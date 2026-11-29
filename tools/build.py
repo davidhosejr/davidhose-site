@@ -1,0 +1,206 @@
+import json, re, html, os, sys
+
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'site')
+d = json.load(open(sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), 'content.json')))
+E = html.escape
+
+
+def paras(h):
+    h = (h or '').replace('<br>', '</p><p>')
+    out = [html.unescape(re.sub(r'<[^>]+>', '', x)).replace('\xa0', ' ').strip()
+           for x in re.findall(r'<p>(.*?)</p>', h, re.S)]
+    return [x for x in out if x]
+
+
+def parse_desc(h):
+    """Split the Squarespace description into labelled parts."""
+    ps = paras(h)
+    parts, cur = [], None
+    for p in ps:
+        if p.endswith(':') and len(p) < 20:
+            cur = [p[:-1].strip(), []]
+            parts.append(cur)
+        elif cur:
+            cur[1].append(p)
+        else:
+            parts.append([None, [p]])
+    return parts
+
+
+def page(title, desc, active, body, path):
+    nav = ''.join(
+        f'<a href="{href}"{" aria-current=\"page\"" if active == key else ""}>{label}</a>'
+        for key, label, href in [('work', 'Work', '/'), ('fun', 'Personal', '/personal/'),
+                                 ('about', 'About', '/about/'), ('resume', 'Resume', '/David_Hose_Resume.pdf')])
+    return f'''<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{E(title)}</title>
+<meta name="description" content="{E(desc)}">
+<link rel="canonical" href="https://www.davidhose.com{path}">
+<meta property="og:title" content="{E(title)}">
+<meta property="og:description" content="{E(desc)}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.davidhose.com{path}">
+<link rel="icon" href="/favicon.png">
+<link rel="preload" href="/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header class="site-header">
+  <a class="brand" href="/">
+    <span class="brand-name">david hose</span>
+    <span class="brand-tag">visual designer and illustrator</span>
+  </a>
+  <nav class="nav">{nav}</nav>
+</header>
+
+<main>
+{body}
+</main>
+
+<footer class="site-footer">
+  <span>&copy; David Hose</span>
+  <nav>
+    <a href="https://www.linkedin.com/in/david-hose-41046a10" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://instagram.com/davidhose333" target="_blank" rel="noopener">Instagram</a>
+    <a href="mailto:david_hose@comcast.net">Email</a>
+  </nav>
+</footer>
+
+</div>
+</body>
+</html>
+'''
+
+
+def write(path, content):
+    f = ROOT + path + 'index.html'
+    os.makedirs(os.path.dirname(f), exist_ok=True)
+    open(f, 'w').write(content)
+
+
+def client_of(p):
+    for label, ps in parse_desc(p['description']):
+        if label == 'Client':
+            return ps[0] if ps else ''
+    return ''
+
+
+def dims(wh):
+    return f' width="{wh[0]}" height="{wh[1]}"' if wh else ''
+
+
+def grid(projects, photo):
+    cards = []
+    for i, p in enumerate(projects):
+        meta = client_of(p)
+        cls = 'card-media photo' if photo(p) else 'card-media'
+        cards.append(f'''  <a class="card" href="/{p['slug']}/">
+    <div class="{cls}"><img src="{p['thumb_file']}"{dims(p.get('thumb_wh'))} alt="" loading="{'eager' if i < 4 else 'lazy'}"></div>
+    <h2 class="card-title">{E(p['title'])}</h2>{f"""
+    <p class="card-meta">{E(meta)}</p>""" if meta else ''}
+  </a>''')
+    return '<div class="grid">\n' + '\n'.join(cards) + '\n</div>'
+
+
+PHOTO_SETS = {'beach', 'clouds', 'night', 'sunset', 'ubc-team-kit'}
+is_photo = lambda p: p['slug'] in {'beach', 'clouds', 'night', 'sunset', 'wallpaper'}
+
+home = d['sections']['home']
+fun = d['sections']['fun']
+home_desc = paras(home['description'])[0]
+
+# Work (home page)
+write('/', page('David Hose | Visual Designer & Illustrator, Seattle', home_desc, 'work',
+                 grid(home['projects'], is_photo), '/'))
+
+# Fun
+fun_desc = paras(fun['description'])[0]
+write('/personal/', page('Personal | David Hose', fun_desc, 'fun', grid(fun['projects'], is_photo), '/personal/'))
+
+# Project pages
+for section, key in [(home, 'work'), (fun, 'fun')]:
+    ps = section['projects']
+    for i, p in enumerate(ps):
+        parts = parse_desc(p['description'])
+        facts = [(l, ps_[0]) for l, ps_ in parts if l in ('Client', 'Role') and ps_]
+        story = [(l, ps_) for l, ps_ in parts if l not in ('Client', 'Role')]
+        facts_html = ''
+        if facts:
+            facts_html = '\n    <dl class="facts">\n' + '\n'.join(
+                f'      <dt>{E(l)}</dt><dd>{E(v)}</dd>' for l, v in facts) + '\n    </dl>'
+        story_html = ''
+        for l, ps_ in story:
+            if l:
+                story_html += f'\n    <h2>{E(l)}</h2>'
+            story_html += ''.join(f'\n    <p>{E(x)}</p>' for x in ps_)
+        figs = []
+        for n, it in enumerate(p['items']):
+            cap = ' '.join(paras(it['body'])) or it.get('title', '')
+            alt = cap or f"{p['title']}, image {n + 1}"
+            figs.append(f'''  <figure>
+    <img src="{it['file']}"{dims(it.get('wh'))} alt="{E(alt)}" loading="{'eager' if n < 2 else 'lazy'}">{f"""
+    <figcaption>{E(cap)}</figcaption>""" if cap else ''}
+  </figure>''')
+        fig_cls = 'figures photos' if p['slug'] in PHOTO_SETS else 'figures'
+        prev_p, next_p = ps[i - 1] if i > 0 else None, ps[i + 1] if i < len(ps) - 1 else None
+        back_href, back_label = ('/', 'All work') if key == 'work' else ('/personal/', 'All personal projects')
+        def pcard(q, cls, label):
+            return (f'\n  <a class="{cls}" href="/{q["slug"]}/"><img src="{q["thumb_file"]}" alt="" loading="lazy">'
+                    f'<span>{label}</span><strong>{E(q["title"])}</strong></a>')
+        pager = '<nav class="pager">'
+        pager += pcard(prev_p, 'prev', 'Previous') if prev_p else '\n  <span class="prev"></span>'
+        pager += f'\n  <a class="all" href="{back_href}">{back_label}</a>'
+        pager += pcard(next_p, 'next', 'Next') if next_p else '\n  <span class="next"></span>'
+        pager += '\n</nav>'
+        crumb = f'<a class="crumb" href="{back_href}">&larr; {back_label}</a>'
+
+        first_text = next((x for _, ps_ in story for x in ps_), home_desc)
+        body = f'''<article>
+{crumb}
+<header class="project-head">
+  <div>
+    <h1>{E(p['title'])}</h1>{facts_html}
+  </div>
+  <div class="text">{story_html}
+  </div>
+</header>
+
+<div class="{fig_cls}">
+{chr(10).join(figs)}
+</div>
+
+{pager}
+</article>'''
+        write(f"/{p['slug']}/", page(f"{p['title']} | David Hose", first_text[:155], key, body, f"/{p['slug']}/"))
+
+# About
+about_body = '''<div class="about">
+  <img src="/images/david-hose.webp" width="392" height="393" alt="David Hose">
+  <div>
+    <h1>Hello, I’m David</h1>
+    <p>I’m a Seattle-based visual designer and illustrator who creates product icons and icon systems that are clear, consistent, and carefully crafted. I’m passionate about the craft of iconography, and I love the challenge of making a small symbol say exactly the right thing.</p>
+    <p><strong>Systems.</strong> I audit, define, and maintain icon libraries at scale, including a set of more than 4,500 icons. I write the guidelines that keep a large set coherent.</p>
+    <p><strong>Craft.</strong> I design for pixel precision and optimize each icon across sizes, from first sketch to production-ready assets. Every detail matters to me, and I never tire of refining a form until it feels right.</p>
+    <p><strong>Collaboration.</strong> I work closely with product teams, engineers, and stakeholders to make products feel clear and friendly.</p>
+    <p>In a world where AI can generate an image in seconds, I believe judgment, taste, and empathy still make the difference in a symbol this small.</p>
+    <p>Outside of work, I ride with a local race team, spend quality time with my family, and cook a mean chili.</p>
+    <div class="contact">
+      <h2>Contact</h2>
+      <p><a href="mailto:david_hose@comcast.net">david_hose@comcast.net</a></p>
+      <p><a href="https://www.linkedin.com/in/david-hose-41046a10" target="_blank" rel="noopener">LinkedIn</a> &nbsp;·&nbsp; <a href="https://instagram.com/davidhose333" target="_blank" rel="noopener">Instagram</a></p>
+    </div>
+  </div>
+</div>'''
+write('/about/', page('About | David Hose', 'Seattle-based icon designer creating clear, consistent product icons and icon systems at scale, from first sketch to production-ready assets.', 'about', about_body, '/about/'))
+
+# 404
+write('/404/', page('Page not found | David Hose', home_desc, None,
+      '<div class="intro"><h1>Page not found</h1><p>That page has moved or no longer exists. <a href="/">Back to work</a>.</p></div>', '/404/'))
+os.replace(ROOT + '/404/index.html', ROOT + '/404.html'); os.rmdir(ROOT + '/404')
+print('ok')

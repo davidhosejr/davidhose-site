@@ -1,0 +1,1679 @@
+{
+ "sections": {
+  "home": {
+   "title": "David Hose | Visual Designer & Illustrator, Seattle",
+   "description": "<p>Portfolio of David Hose, a Seattle-based icon designer. Product icons, icon systems, and emoji for Microsoft Office, Windows, Visual Studio, and Azure.</p>",
+   "projects": [
+    {
+     "slug": "visual-studio-2026-product-icon",
+     "title": "Visual Studio 2026 Product Icon Refresh",
+     "description": "<p><strong>Client:</strong></p><p>Microsoft, Visual Studio<strong><br><br>Role:</strong></p><p>Designer</p><p>&nbsp;<strong>Challenge:</strong></p><p>The challenge was to evolve the Visual Studio launch icon in a way that meaningfully reflected the product’s growth. It needed to stand apart from previous and current taskbar icons while aligning with Microsoft’s updated product icon system, including its visual style and color guidance.</p><p><strong>Solution:</strong></p><p>The approved Visual Studio icon preserves its recognizable infinity symbol while refreshing its visual treatment to align with Microsoft’s product icon system.</p>",
+     "thumb": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790459954296-KLSDVI2ZU0U3WIX46CS4/09+Visual+Studio+Product+Icon+Refresh+Final.png",
+     "thumb_size": "748x486",
+     "items": [
+      {
+       "title": "",
+       "body": "<p>Past and current Visual Studio product launch icons.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790462430951-JY0Y8VNFMOABPR2NTPVP/01+Visual+Studio+Product+Icon+Refresh+History.png",
+       "size": "748x528",
+       "file": "/images/visual-studio-2026-product-icon/01-visual-studio-product-icon-refresh-history.webp",
+       "wh": [
+        748,
+        528
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Finding the shape: Visual Studio icon explorations.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1791231323589-TWVILTODTTECK35VQOBA/03+Visual+Studio+Product+Icon+Refresh+Explorations_sketch.png",
+       "size": "2244x1383",
+       "file": "/images/visual-studio-2026-product-icon/02-visual-studio-product-icon-refresh-explorations-sketch.webp",
+       "wh": [
+        2000,
+        1233
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Initial explorations, playing with the infinity symbol.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790459950936-3PJZG9172FO53ETLJOWZ/03+Visual+Studio+Product+Icon+Refresh+Explorations.png",
+       "size": "748x461",
+       "file": "/images/visual-studio-2026-product-icon/03-visual-studio-product-icon-refresh-explorations.webp",
+       "wh": [
+        748,
+        461
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>The construction of the refreshed product icon.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790459951924-XFAN3HMXAUF50PBDRABG/04+Visual+Studio+Product+Icon+Refresh+Craft.png",
+       "size": "748x461",
+       "file": "/images/visual-studio-2026-product-icon/04-visual-studio-product-icon-refresh-craft.webp",
+       "wh": [
+        748,
+        461
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Visual Studio product icons: comparison and evolution.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790459951989-QNUYM2PDD0H1YWM6O6M5/05+Visual+Studio+Product+Icon+Refresh+Evolution.png",
+       "size": "748x390",
+       "file": "/images/visual-studio-2026-product-icon/05-visual-studio-product-icon-refresh-evolution.png",
+       "wh": [
+        748,
+        390
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Visual Studio scale ramp for various UI size requirements.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790459952926-E2H97VCOG5T9LQXLE77Y/06+Visual+Studio+Product+Icon+Refresh+Scalability.png",
+       "size": "748x390",
+       "file": "/images/visual-studio-2026-product-icon/06-visual-studio-product-icon-refresh-scalability.webp",
+       "wh": [
+        748,
+        390
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Windows taskbar context screens.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790459953193-HN40KLE5S5469YWLUOCX/07+Visual+Studio+Product+Icon+Refresh+Context.png",
+       "size": "748x413",
+       "file": "/images/visual-studio-2026-product-icon/07-visual-studio-product-icon-refresh-context.webp",
+       "wh": [
+        748,
+        413
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Refreshed Visual Studio icon shown alongside some of Microsoft’s product icons to highlight its visual alignment.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790459954105-BSZ0ZC9L3M5LVYMZO1F4/08+Visual+Studio+Product+Icon+Refresh+Microsof+ecosystem.png",
+       "size": "748x486",
+       "file": "/images/visual-studio-2026-product-icon/08-visual-studio-product-icon-refresh-microsof-ecosystem.webp",
+       "wh": [
+        748,
+        486
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Refreshed Visual Studio 2026 product icon.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790459954296-KLSDVI2ZU0U3WIX46CS4/09+Visual+Studio+Product+Icon+Refresh+Final.png",
+       "size": "748x486",
+       "file": "/images/visual-studio-2026-product-icon/09-visual-studio-product-icon-refresh-final.png",
+       "wh": [
+        748,
+        486
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1792378820937-LO2XGQHDEAPYUMGJB1B5/10+Visual+Studio+Product+Icon+Context.png",
+       "size": "748x356",
+       "file": "/images/visual-studio-2026-product-icon/10-visual-studio-product-icon-context.webp",
+       "wh": [
+        748,
+        356
+       ]
+      }
+     ],
+     "thumb_file": "/images/visual-studio-2026-product-icon/thumb-visual-studio-product-icon-refresh-final.png",
+     "thumb_wh": [
+      748,
+      486
+     ]
+    },
+    {
+     "slug": "marketplace-python-data-science",
+     "title": "Marketplace Icon: Python Data Science",
+     "description": "<p><strong>Client:</strong></p><p>Microsoft, Visual Studio Code</p><p><strong>Role:</strong></p><p>Designer</p><p><strong>Challenge:</strong><br>Create a distinctive icon for the Python Data Science extension in the Visual Studio Code Marketplace. I collaborated with the requester to explore several concepts that captured the spirit of data science.</p><p><strong>Solution:</strong><br>We selected the concept that best expressed the extension’s purpose and refined it into its marketplace icon.</p>",
+     "thumb": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790468452962-EKC0PQ1FDS6PA9ZD89QI/01+Marketplace+Python+Data+Science+-+Explorations.png",
+     "thumb_size": "748x500",
+     "items": [
+      {
+       "title": "",
+       "body": "<p>Python Data Science: initial set of comps.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790468452962-EKC0PQ1FDS6PA9ZD89QI/01+Marketplace+Python+Data+Science+-+Explorations.png",
+       "size": "748x500",
+       "file": "/images/marketplace-python-data-science/01-marketplace-python-data-science-explorations.webp",
+       "wh": [
+        748,
+        500
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Python Data Science marketplace icon shown in context.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790471381462-L00P4IE1UW24QCSJ7OTL/02+Marketplace+Python+Data+Science+-+Context.png",
+       "size": "748x639",
+       "file": "/images/marketplace-python-data-science/02-marketplace-python-data-science-context.webp",
+       "wh": [
+        748,
+        639
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Other examples of Marketplace iconography.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790468454010-984IM8JIYW92B76K2PAN/03+Marketplace+Other.png",
+       "size": "748x692",
+       "file": "/images/marketplace-python-data-science/03-marketplace-other.webp",
+       "wh": [
+        748,
+        692
+       ]
+      }
+     ],
+     "thumb_file": "/images/marketplace-python-data-science/thumb-marketplace-python-data-science-explorations.webp",
+     "thumb_wh": [
+      748,
+      500
+     ]
+    },
+    {
+     "slug": "azure-devops-iconography-update",
+     "title": "Azure DevOps Iconography Update",
+     "description": "<p><strong>Client:</strong></p><p>Microsoft Azure DevOps</p><p><strong>Role:</strong></p><p>Designer</p><p><strong>Challenge:<br></strong>The Azure DevOps product and navigation icons had not been refreshed in some time and felt dated alongside Microsoft’s current iconography. The task was to update them to meet current style guidance while preserving their established visual language.</p><p><strong>Solution:<br></strong>I refreshed the Azure DevOps product and navigation icons to align with Microsoft’s current iconography while preserving their familiar visual metaphors. The updated forms bring greater balance, clarity, and visual appeal to the experience.</p>",
+     "thumb": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790464061032-7U2XDWO0I2NRYZ9KIAW3/06+ADO+Product+Icon+Craft.png",
+     "thumb_size": "748x461",
+     "items": [
+      {
+       "title": "",
+       "body": "<p>Azure DevOps product icon ‘before’ &amp; ‘after.’</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790462606038-HH1SGZHRJHPOOJ6Z1HD1/01+ADO+Before+and+After.png",
+       "size": "748x349",
+       "file": "/images/azure-devops-iconography-update/01-ado-before-and-after.webp",
+       "wh": [
+        748,
+        349
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Original navigation icons.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790462606065-LWJ69OOQ0EGO8MBP5J5I/02+ADO+Navigation+Icons+Before.png",
+       "size": "748x440",
+       "file": "/images/azure-devops-iconography-update/02-ado-navigation-icons-before.webp",
+       "wh": [
+        748,
+        440
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Updated navigation icons: visually balanced, subtle gradients, uniform style.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790462607129-RF4QLQDOFTBUZBVHXY3E/03+ADO+Navigation+Icons+After.png",
+       "size": "748x440",
+       "file": "/images/azure-devops-iconography-update/03-ado-navigation-icons-after.webp",
+       "wh": [
+        748,
+        440
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Context screen: Before.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790462607268-9519VZFDZ4REN0J46W3Q/04+ADO+Context+Before.png",
+       "size": "748x755",
+       "file": "/images/azure-devops-iconography-update/04-ado-context-before.webp",
+       "wh": [
+        748,
+        755
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Context screen: After.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790462608187-1QBND7991LMG0T6ODSJB/05+ADO+Context+After.png",
+       "size": "748x755",
+       "file": "/images/azure-devops-iconography-update/05-ado-context-after.webp",
+       "wh": [
+        748,
+        755
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>The construction of the refreshed product icon.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790464061032-7U2XDWO0I2NRYZ9KIAW3/06+ADO+Product+Icon+Craft.png",
+       "size": "748x461",
+       "file": "/images/azure-devops-iconography-update/06-ado-product-icon-craft.webp",
+       "wh": [
+        748,
+        461
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Refreshed Azure DevOps product icon.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790464061052-6JGEX4HNRXP6T3AF4RND/07+ADO+Product+Icon+Final.png",
+       "size": "748x461",
+       "file": "/images/azure-devops-iconography-update/07-ado-product-icon-final.webp",
+       "wh": [
+        748,
+        461
+       ]
+      }
+     ],
+     "thumb_file": "/images/azure-devops-iconography-update/thumb-ado-product-icon-craft.webp",
+     "thumb_wh": [
+      748,
+      461
+     ]
+    },
+    {
+     "slug": "visual-studio-ui-icon-updates",
+     "title": "Visual Studio UI Icon Updates",
+     "description": "<p><strong>Client:</strong></p><p>Microsoft, Visual Studio</p><p><strong>Role:</strong></p><p>Designer</p><p><strong>Challenge:<br></strong>Visual Studio’s UI contains more than 4,500 icons, many of which used a visual style that differed from Microsoft Fluent. The challenge was to bring the full icon set into alignment with Fluent while preserving recognizable metaphors and supporting a consistent, modern experience across devices.</p><p><strong>Solution:<br></strong>I audited and refreshed the iconography, correcting inconsistencies and clarifying metaphors that could confuse customers. The resulting system aligns Visual Studio with Fluent and creates a more cohesive experience across Microsoft applications.</p>",
+     "thumb": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790467121836-RUXH4T1Q8HGK4K0FBRLB/08+VS+Refresh+-+Examples.png",
+     "thumb_size": "748x420",
+     "items": [
+      {
+       "title": "",
+       "body": "<p>Example of Visual Studio UI iconography style evolution.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790465941735-J1YS36HW733NDHUILUKQ/01+VS+Refresh+-+History.png",
+       "size": "748x420",
+       "file": "/images/visual-studio-ui-icon-updates/01-vs-refresh-history.webp",
+       "wh": [
+        748,
+        420
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Sample icon construction.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790466312580-Z5CWKNGKVL8RHQNGC5Q2/02+VS+Refresh+-+Construction.png",
+       "size": "748x270",
+       "file": "/images/visual-studio-ui-icon-updates/02-vs-refresh-construction.webp",
+       "wh": [
+        748,
+        270
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Layout: Icons were designed with a base element and can contain up to two overlays.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790466314750-7W38D7G3Y3OTHRWHG3I8/03+VS+Refresh+-+Layout.png",
+       "size": "748x372",
+       "file": "/images/visual-studio-ui-icon-updates/03-vs-refresh-layout.png",
+       "wh": [
+        748,
+        372
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Style guidance for stacking order and semantic meaning of dashed lines.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790465837491-Q2LZ37RC57WJOYQ2XLTJ/05+VS+Refresh+-+Style+Guidance.png",
+       "size": "748x526",
+       "file": "/images/visual-studio-ui-icon-updates/04-vs-refresh-style-guidance.webp",
+       "wh": [
+        748,
+        526
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Example of consistency improvements and metaphor clarity.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1791129770706-DMHMK4BDYWBVXCS1R5CG/06+VS+Refresh+-+Before+and+After.png",
+       "size": "748x785",
+       "file": "/images/visual-studio-ui-icon-updates/05-vs-refresh-before-and-after.webp",
+       "wh": [
+        748,
+        785
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Example of some of the refreshed Visual Studio 2026 UI icons.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790467121836-RUXH4T1Q8HGK4K0FBRLB/08+VS+Refresh+-+Examples.png",
+       "size": "748x420",
+       "file": "/images/visual-studio-ui-icon-updates/06-vs-refresh-examples.webp",
+       "wh": [
+        748,
+        420
+       ]
+      }
+     ],
+     "thumb_file": "/images/visual-studio-ui-icon-updates/thumb-vs-refresh-examples.webp",
+     "thumb_wh": [
+      748,
+      420
+     ]
+    },
+    {
+     "slug": "azure-sre-agent",
+     "title": "Azure SRE Agent",
+     "description": "<p><strong>Client:</strong></p><p>Microsoft, Azure</p><p><strong>Role:</strong></p><p>Designer</p><p><strong>Challenge:<br></strong>With just two weeks until Microsoft Build 2025, I was tasked with creating a product icon for Azure SRE Agent ahead of its public announcement. I explored an abstract “S” form that could convey movement and energy, developing several concepts for review. Through critique and refinement, I shaped the strongest direction into a polished icon within the tight timeline.</p><p><strong>Solution:<br></strong>The final icon pairs a bold, dynamic “S” with a clear sense of motion, giving Azure SRE Agent a distinctive visual identity. It debuted as part of the product’s preview announcement at Microsoft Build 2025, introduced by Microsoft CEO Satya Nadella.</p>",
+     "thumb": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790467342837-C2LELIGBJMAXKDFZRR1G/03+SRE+Agent+Final.png",
+     "thumb_size": "748x486",
+     "items": [
+      {
+       "title": "",
+       "body": "<p>Initial set of comps for Azure SRE Agent.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790467341706-HBVE2SI32ZLD47QLCEWL/01+SRE+Agent+Explorations.png",
+       "size": "748x682",
+       "file": "/images/azure-sre-agent/01-sre-agent-explorations.webp",
+       "wh": [
+        748,
+        682
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Refinement to chosen direction.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790467342706-A2ZQPPJLO92KF9EPBJDF/02+SRE+Agent+Refinement.png",
+       "size": "748x390",
+       "file": "/images/azure-sre-agent/02-sre-agent-refinement.webp",
+       "wh": [
+        748,
+        390
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790467342837-C2LELIGBJMAXKDFZRR1G/03+SRE+Agent+Final.png",
+       "size": "748x486",
+       "file": "/images/azure-sre-agent/03-sre-agent-final.png",
+       "wh": [
+        748,
+        486
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Context screen</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790467341640-1VW835H2MDDAFAME2WZX/04+SRE+Agent+Context.png",
+       "size": "748x492",
+       "file": "/images/azure-sre-agent/04-sre-agent-context.webp",
+       "wh": [
+        748,
+        492
+       ]
+      }
+     ],
+     "thumb_file": "/images/azure-sre-agent/thumb-sre-agent-final.webp",
+     "thumb_wh": [
+      748,
+      486
+     ]
+    },
+    {
+     "slug": "azure-business-process-tracking",
+     "title": "Azure Business Process Tracking",
+     "description": "<p><strong>Client:</strong><br>Microsoft Azure</p><p><strong>Role:</strong></p><p>Designer</p><p>&nbsp;<strong>Challenge:</strong><br>Create a distinctive icon for Microsoft Azure Business Process Tracking.</p><p><strong>Solution:</strong><br>I explored several concepts inspired by the idea of business tracking. After reviewing the options with the requester, we refined the preferred direction into the final icon.</p>",
+     "thumb": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790473221680-V6FEFEG7VDQUXLZJGQ6U/01+Azure+Business+Process+Tracking+-+Explorations.png",
+     "thumb_size": "748x349",
+     "items": [
+      {
+       "title": "",
+       "body": "<p>Several options for the business tracking concept.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790473221680-V6FEFEG7VDQUXLZJGQ6U/01+Azure+Business+Process+Tracking+-+Explorations.png",
+       "size": "748x349",
+       "file": "/images/azure-business-process-tracking/01-azure-business-process-tracking-explorations.webp",
+       "wh": [
+        748,
+        349
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Refinement on chosen direction.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790473221760-5SJ5WOUG0LX80MD54X0P/02+Azure+Business+Process+Tracking+-+Refinement.png",
+       "size": "748x756",
+       "file": "/images/azure-business-process-tracking/02-azure-business-process-tracking-refinement.webp",
+       "wh": [
+        748,
+        756
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Final icon and context screen.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790473222663-59NI4VC0279FP63HK45F/03+Azure+Business+Process+Tracking+-+Final.png",
+       "size": "748x701",
+       "file": "/images/azure-business-process-tracking/03-azure-business-process-tracking-final.webp",
+       "wh": [
+        748,
+        701
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Several options for Azure Sandboxes.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1792378897844-G1T83XEI298QM8IZB7F5/04+Azure+ACA+Sandboxes+-+Explorations.png",
+       "size": "748x349",
+       "file": "/images/azure-business-process-tracking/04-azure-aca-sandboxes-explorations.png",
+       "wh": [
+        748,
+        349
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Azure Sandboxes icon shown in context.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1792378904122-XA31396HOP4GVSD6HZRZ/05+Azure+ACA+Sandboxes+-+Final.png",
+       "size": "748x633",
+       "file": "/images/azure-business-process-tracking/05-azure-aca-sandboxes-final.webp",
+       "wh": [
+        748,
+        633
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Playful explorations of Azure icons for different requests, experimenting with form, gradients, and color.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1792437532827-I10MJO88K4VVLAJ71ZCC/06+Azure+Other.png",
+       "size": "748x399",
+       "file": "/images/azure-business-process-tracking/06-azure-other.webp",
+       "wh": [
+        748,
+        399
+       ]
+      }
+     ],
+     "thumb_file": "/images/azure-business-process-tracking/thumb-azure-business-process-tracking-explorations.webp",
+     "thumb_wh": [
+      748,
+      349
+     ]
+    },
+    {
+     "slug": "figma-plugin-icons",
+     "title": "Figma Plugin Icons",
+     "description": "<p><strong>Client:</strong></p><p>Microsoft</p><p><strong>Role:</strong></p><p>Designer</p><p><strong>Challenge:</strong><br>A Microsoft Senior UX Engineer created a series of Figma plugins and needed icons to distinguish each plugin’s key feature while showing they belonged to the same family.</p><p><strong>Solution:</strong><br>I designed a consistent icon system using a hexagon-shaped container paired with a monoline symbol in Microsoft Fluent style. Each symbol represents a plugin’s main feature, while the shared hexagon ties the set together as a cohesive Microsoft collection.</p>",
+     "thumb": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790475435535-Z8ZRTKD6MT86LVJAF17O/05+Microsoft+Figma+Plugin+Icons+Highlight.png",
+     "thumb_size": "748x486",
+     "items": [
+      {
+       "title": "",
+       "body": "<p>Microsoft Figma Plugin Icons.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790474699619-9P4AGGJG7PXJ71OKUH5W/01+Microsoft+Figma+Plugin+Icons+-+Icons.png",
+       "size": "748x611",
+       "file": "/images/figma-plugin-icons/01-microsoft-figma-plugin-icons-icons.png",
+       "wh": [
+        748,
+        611
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Context screen: 1</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790474700269-SD3V5AYC8Z9WI6HI3TB3/02+Microsoft+Figma+Plugin+Icons+-+Context.png",
+       "size": "748x622",
+       "file": "/images/figma-plugin-icons/02-microsoft-figma-plugin-icons-context.webp",
+       "wh": [
+        748,
+        622
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Context screen: 2</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790474701442-FTETYZRZ9W4B3EMIPAXD/03+Microsoft+Figma+Plugin+Icons+-+Context.png",
+       "size": "748x622",
+       "file": "/images/figma-plugin-icons/03-microsoft-figma-plugin-icons-context.webp",
+       "wh": [
+        748,
+        622
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Context screen: 3</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790474702209-3XQG3IU6LLLW18WPXXNJ/04+Microsoft+Figma+Plugin+Icons+-+Context.png",
+       "size": "748x622",
+       "file": "/images/figma-plugin-icons/04-microsoft-figma-plugin-icons-context.webp",
+       "wh": [
+        748,
+        622
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790475435535-Z8ZRTKD6MT86LVJAF17O/05+Microsoft+Figma+Plugin+Icons+Highlight.png",
+       "size": "748x486",
+       "file": "/images/figma-plugin-icons/05-microsoft-figma-plugin-icons-highlight.webp",
+       "wh": [
+        748,
+        486
+       ]
+      }
+     ],
+     "thumb_file": "/images/figma-plugin-icons/thumb-microsoft-figma-plugin-icons-highlight.png",
+     "thumb_wh": [
+      748,
+      486
+     ]
+    },
+    {
+     "slug": "ai-gateway",
+     "title": "AI Gateway",
+     "description": "<p><strong>Client:</strong></p><p>Microsoft Azure</p><p><strong>Role:</strong></p><p>Designer</p><p><strong>Challenge:</strong><br>Create a distinctive icon to represent Microsoft’s AI Gateway, a managed Azure service that connects applications with AI models and tools.</p><p><strong>Solution:</strong><br>I explored concepts inspired by AI, connection, speed, and access. Following stakeholder review, I refined the strongest directions and developed the selected concept into an approved icon.</p>",
+     "thumb": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790473561560-AXNVIWUB22Q32F5MKJ0W/02+AI+Gateway+-+Round+02.png",
+     "thumb_size": "748x482",
+     "items": [
+      {
+       "title": "",
+       "body": "<p>First set of comps created for Azure AI Gateway.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790473561619-QO8GYP7Q585TUKXQX30A/01+AI+Gateway+-+Round+01.png",
+       "size": "748x375",
+       "file": "/images/ai-gateway/01-ai-gateway-round-01.png",
+       "wh": [
+        748,
+        375
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Second set of comps created for Azure AI Gateway.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790473561560-AXNVIWUB22Q32F5MKJ0W/02+AI+Gateway+-+Round+02.png",
+       "size": "748x482",
+       "file": "/images/ai-gateway/02-ai-gateway-round-02.webp",
+       "wh": [
+        748,
+        482
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Final icon and context screens.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1792378767286-PG98U9SWAPTX5P4QHJD2/03+AI+Gateway+-+Final+Context.png",
+       "size": "748x1186",
+       "file": "/images/ai-gateway/03-ai-gateway-final-context.webp",
+       "wh": [
+        748,
+        1186
+       ]
+      }
+     ],
+     "thumb_file": "/images/ai-gateway/thumb-ai-gateway-round-02.webp",
+     "thumb_wh": [
+      748,
+      482
+     ]
+    },
+    {
+     "slug": "win10emoji",
+     "title": "Emoji",
+     "description": "<p><strong>Client:</strong></p><p>Microsoft, Windows</p><p><strong>Role:</strong></p><p>Illustrator, Production</p><p><strong>Challenge:</strong></p><p>In collaboration with Windows Design Group and Portland-based studio Always with Honor, I helped create more than 450 emoji for Windows 10. We established a bright, expressive geometric style and a pixel-precise design system that met Microsoft’s display requirements and remained legible at small sizes. A bold black outline helped each emoji stand out against any background.</p><p>After the initial release, our internal team extended the emoji library in line with new candidates approved by the Unicode Consortium. We created hundreds of designs, refining each through multiple rounds of review and approval, then prepared the final artwork for color-font production.</p><p><strong>Solution:</strong></p><p>Once the visual style was established, I designed hundreds of emoji in Illustrator, maintaining consistency and attention to detail. After approval, I prepared each design as a layered, font-ready file, organizing artwork by color and refining shapes for legibility at smaller sizes.</p>",
+     "thumb": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1601504106513-13O6ZSTMS4049TDIDR9M/01_Thumbnail_500x.png",
+     "thumb_size": "500x500",
+     "items": [
+      {
+       "title": "",
+       "body": "<p>Example of some of the many colorful emoji I created for Microsoft.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1601504106513-13O6ZSTMS4049TDIDR9M/01_Thumbnail_500x.png",
+       "size": "500x500",
+       "file": "/images/win10emoji/01-thumbnail-500x.webp",
+       "wh": [
+        500,
+        500
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Each emoji requires a black and white version called a fallback. When a display system encounters a character that is not part of the repertoire of any of the other available fonts, a symbol from a fallback font is used instead.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1601504148167-A0KS8MKD5NI232ZRINA2/01_ThumbnailFall_500x.png",
+       "size": "500x500",
+       "file": "/images/win10emoji/02-thumbnailfall-500x.webp",
+       "wh": [
+        500,
+        500
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Emoji I created using pure geometry. Each emoji is snapped to grid to ensure pixel perfection when rendered at smaller sizes.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1537817094534-TPCEVRP4GYJBO1H6MGER/EmojiGrid2.png",
+       "size": "612x297",
+       "file": "/images/win10emoji/03-emojigrid2.png",
+       "wh": [
+        612,
+        297
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>I performed final production on all approved emoji. This involved creating individual Illustrator files with separated color layers.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1537666862899-IFBLRMARUCKF0DFHTSE9/EmojiLayers.png",
+       "size": "880x444",
+       "file": "/images/win10emoji/04-emojilayers.webp",
+       "wh": [
+        880,
+        444
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Example of comp sheets used to explore various design iterations.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1537723649265-EWMV2K11BLW45RL4XLV9/compsheet.png",
+       "size": "1000x500",
+       "file": "/images/win10emoji/05-compsheet.webp",
+       "wh": [
+        1000,
+        500
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>A small sample from hundreds of emoji I conceptualized, designed, and produced.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1538752004486-ARGXJ68JF6Z4OYTG0OG2/EmojiSamples2.png",
+       "size": "788x1000",
+       "file": "/images/win10emoji/06-emojisamples2.webp",
+       "wh": [
+        788,
+        1000
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>The redesign also added skin tones.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1791818924697-S30KN2BFFH52JQVEQJVK/EmojiFitz.png",
+       "size": "800x593",
+       "file": "/images/win10emoji/07-emojifitz.webp",
+       "wh": [
+        800,
+        593
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Emoji incorporated in Microsoft’s touch keyboard.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1537818325020-3WXM8074MOZ95897I6UH/EmojiContext.png",
+       "size": "1150x772",
+       "file": "/images/win10emoji/08-emojicontext.webp",
+       "wh": [
+        1150,
+        772
+       ]
+      }
+     ],
+     "thumb_file": "/images/win10emoji/thumb-thumbnail-500x.webp",
+     "thumb_wh": [
+      500,
+      500
+     ]
+    },
+    {
+     "slug": "microsoft-office-application-icons",
+     "title": "Microsoft Office Application Icons",
+     "description": "<p><strong>Client:</strong></p><p>Microsoft Office </p><p><strong>Role: </strong></p><p>Visual Designer </p><p><strong>Challenge:</strong><br>Refresh Microsoft Office’s application icons to reflect meaningful product changes for more than one billion customers. The redesign needed to signal innovation and progress while preserving the familiarity people associate with Office.</p><p><strong>Solution:</strong><br>I partnered with product teams and stakeholders to develop a cohesive icon system across the Office suite. Each icon uses a distinct symbol to express its application’s core purpose, while shared design principles bring clarity and harmony across the collection. A refreshed palette of bolder, lighter, friendlier hues gives the icons a more contemporary feel.</p>",
+     "thumb": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1594668134499-NLKLO96852S25YYH2JE8/Office_03_Context_01.png",
+     "thumb_size": "750x578",
+     "items": [
+      {
+       "title": "",
+       "body": "<p>The top row represents the legacy versions of the Office application icons. The second row shows the refreshed monochromatic design updates. The third row shows the full-color redesigned app icons.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1594669168831-LY4EUWBHVCDNK2MSCMN8/Office_01.png",
+       "size": "750x480",
+       "file": "/images/microsoft-office-application-icons/01-office-01.png",
+       "wh": [
+        750,
+        480
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Optimized size ramps of each of the Office application icons.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1594668097334-DZ429A997OTFMX356S1I/Office_01_Ramps.png",
+       "size": "750x610",
+       "file": "/images/microsoft-office-application-icons/02-office-01-ramps.webp",
+       "wh": [
+        750,
+        610
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Examples of initial explorations.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1594668104545-OXXJKSYV7OZPJD6MKYLM/Office_02_Explorations.png",
+       "size": "750x605",
+       "file": "/images/microsoft-office-application-icons/03-office-02-explorations.webp",
+       "wh": [
+        750,
+        605
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Context screen: www.Office.com</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1594668134499-NLKLO96852S25YYH2JE8/Office_03_Context_01.png",
+       "size": "750x578",
+       "file": "/images/microsoft-office-application-icons/04-office-03-context-01.webp",
+       "wh": [
+        750,
+        578
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Context screen: Microsoft Store</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1594668140595-XTGTKWLFJNQW904QLWQJ/Office_03_Context_02.png",
+       "size": "750x403",
+       "file": "/images/microsoft-office-application-icons/05-office-03-context-02.png",
+       "wh": [
+        750,
+        403
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Context screen: Office Apps displayed on multiple devices</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1594668149023-0HBZ0LWEP9C200TUZECD/Office_03_Context_03.png",
+       "size": "750x408",
+       "file": "/images/microsoft-office-application-icons/06-office-03-context-03.webp",
+       "wh": [
+        750,
+        408
+       ]
+      }
+     ],
+     "thumb_file": "/images/microsoft-office-application-icons/thumb-office-03-context-01.webp",
+     "thumb_wh": [
+      750,
+      578
+     ]
+    },
+    {
+     "slug": "feicons",
+     "title": "File Explorer Icon Refresh",
+     "description": "<p><strong>Client:</strong></p><p>Microsoft, Windows</p><p><strong>Role:</strong></p><p>Designer, Production</p><p><strong>Challenge:</strong><br>With the release of Windows 10, the Windows Design Group set out to refresh the File Explorer icon library. The work began with an audit of icons in active use, followed by the development of a modern, cohesive visual system that retained a sense of familiarity with the legacy designs. We explored line weight, color, lighting, angles, and scale to ensure the icons remained clear across high-DPI displays.</p><p><strong>Solution:</strong><br>After establishing and testing the visual direction, I designed hundreds of desktop-style icons for Windows 10 File Explorer, bringing the refreshed system to life across the operating system.</p>",
+     "thumb": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1537805774075-MOG2OFK8LVNMI8NU2KYN/SamleFE_Dimentional.png",
+     "thumb_size": "811x811",
+     "items": [
+      {
+       "title": "",
+       "body": "<p>The top row represents a sample of Vista icons that required a visual refresh for the release of Windows 10. The second row shows a first pass based on Basel (metro) style. This direction proved to be too far removed from the Vista icons users were familiar with. The bottom row represents the approved direction.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1537660718356-PZ6CR67S7IAADMC9RID2/Comparisons_Pg01.png",
+       "size": "655x439",
+       "file": "/images/feicons/01-comparisons-pg01.webp",
+       "wh": [
+        655,
+        439
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Uniform angles and light source were implemented for all 3D icons.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1537667708415-YY1ZPV4SDDUN0Z4D21EM/FEspecs.png",
+       "size": "511x205",
+       "file": "/images/feicons/02-fespecs.webp",
+       "wh": [
+        511,
+        205
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>HoloLens image I created using Illustrator.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1537670446192-BGZVGILOHV8OBFGLFP5Z/HoloLens_illustration.png",
+       "size": "749x405",
+       "file": "/images/feicons/03-hololens-illustration.webp",
+       "wh": [
+        749,
+        405
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Optimized size ramp of the HoloLens icon.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1537670362254-KLGO13N1ARR3SYB2K2MY/HoloLens.png",
+       "size": "749x277",
+       "file": "/images/feicons/04-hololens.webp",
+       "wh": [
+        749,
+        277
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Windows File Explorer icons I designed maintaining a consistent dimetric perspective.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1537805774075-MOG2OFK8LVNMI8NU2KYN/SamleFE_Dimentional.png",
+       "size": "811x811",
+       "file": "/images/feicons/05-samlefe-dimentional.png",
+       "wh": [
+        811,
+        811
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Flat Windows File Explorer icons I designed.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1537805773996-QSFZTIQQF72G8VBLRJRF/SamleFE_Flat.png",
+       "size": "811x811",
+       "file": "/images/feicons/06-samlefe-flat.png",
+       "wh": [
+        811,
+        811
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Successful Windows 10 File Explorer icon implementation.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1537667368745-XGOZ9R2V6KNOLNKA7UUW/FEicons.png",
+       "size": "703x585",
+       "file": "/images/feicons/07-feicons.webp",
+       "wh": [
+        703,
+        585
+       ]
+      }
+     ],
+     "thumb_file": "/images/feicons/thumb-samlefe-dimentional.webp",
+     "thumb_wh": [
+      811,
+      811
+     ]
+    },
+    {
+     "slug": "wallpaper",
+     "title": "Holiday Desktop Wallpaper",
+     "description": "<p><strong>Client:</strong></p><p>Microsoft, Windows</p><p><strong>Role:</strong></p><p>Visual Designer</p><p><strong>Challenge:</strong><br>Create a series of holiday-themed Ninja Cat wallpapers for the Microsoft Store. Our illustration team set out to place Microsoft’s beloved mascot in imaginative, epic scenes with a festive twist.</p><p><strong>Solution:</strong><br>I sketched initial concepts and brought three distinct wallpaper ideas to life in Illustrator. Working closely with the team made the project a fun, collaborative exploration of the Ninja Cat universe.</p>",
+     "thumb": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1537671959858-GXZN4VRGEI73JDQ7II18/MonsterTruckPresents_1920x1200.png",
+     "thumb_size": "1920x1200",
+     "items": [
+      {
+       "title": "",
+       "body": "<p>Ninja Cat going off-road.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1537671959858-GXZN4VRGEI73JDQ7II18/MonsterTruckPresents_1920x1200.png",
+       "size": "1920x1200",
+       "file": "/images/wallpaper/01-monstertruckpresents-1920x1200.webp",
+       "wh": [
+        1920,
+        1200
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Ninja Cat snowmobiling around Mt. Rainier. </p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1537671960875-WEF3TSI8906Y0QX94840/Snowmobile_1920x1200.png",
+       "size": "1920x1200",
+       "file": "/images/wallpaper/02-snowmobile-1920x1200.webp",
+       "wh": [
+        1920,
+        1200
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>A fun illustration of Ninja Cat ice fishing.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1537671959628-P7OCZLXAJS532KFBP0L5/FishingPole_1920x1200.png",
+       "size": "1920x1200",
+       "file": "/images/wallpaper/03-fishingpole-1920x1200.webp",
+       "wh": [
+        1920,
+        1200
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Our holiday-themed wallpaper featured for download in the Microsoft Store.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1537673514719-135K29U8JU64J45286VF/wallpaper.png",
+       "size": "886x831",
+       "file": "/images/wallpaper/04-wallpaper.webp",
+       "wh": [
+        886,
+        831
+       ]
+      }
+     ],
+     "thumb_file": "/images/wallpaper/thumb-monstertruckpresents-1920x1200.webp",
+     "thumb_wh": [
+      1920,
+      1200
+     ]
+    },
+    {
+     "slug": "tipillustrations",
+     "title": "Tip Illustrations",
+     "description": "<p><strong>Client:</strong></p><p>Microsoft, Windows</p><p><strong>Role:</strong></p><p>Visual Designer</p><p><strong>Challenge:</strong><br>For the Windows 10 Tips app, Microsoft wanted to help users discover and navigate key features. The challenge was to create supporting illustrations that made each tip clear and easy to understand.</p><p><strong>Solution:</strong><br>I partnered with writers and content producers to create illustrations using the Windows Design Group’s guidelines. By simplifying surrounding interface details, the artwork drew attention to each tip’s key action. For tips best explained through motion, I developed keyframes for animators to bring to life.</p>",
+     "thumb": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1538752537955-0NL4F95G0740SET79HQW/TipsApp.png",
+     "thumb_size": "1258x769",
+     "items": [
+      {
+       "title": "",
+       "body": "<p>Windows 10 Tips app.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1538752661535-P8WCFBA71AK71TTUWAPI/TipsApp_front.png",
+       "size": "1258x769",
+       "file": "/images/tipillustrations/01-tipsapp-front.webp",
+       "wh": [
+        1258,
+        769
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Tip Illustration I created in context.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1538752537955-0NL4F95G0740SET79HQW/TipsApp.png",
+       "size": "1258x769",
+       "file": "/images/tipillustrations/02-tipsapp.webp",
+       "wh": [
+        1258,
+        769
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Illustrating how to turn on automatic photo uploads from your mobile device to your computer.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1537671827816-AN1CGLYNN08I7YZ65VJL/autouploadphotosandroid-30.png",
+       "size": "1100x618",
+       "file": "/images/tipillustrations/03-autouploadphotosandroid-30.webp",
+       "wh": [
+        1100,
+        618
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Illustrating the ability to work on files between devices.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1537671809951-HW41ZPIPYGS4U7JR9AX7/officemobile-4053.png",
+       "size": "1100x618",
+       "file": "/images/tipillustrations/04-officemobile-4053.webp",
+       "wh": [
+        1100,
+        618
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Created as a still image for animation, this tip shows OneNote’s ability to convert written text into live text.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1537671817581-LVOOX9TK3DZ4RJMCZGFZ/onenotemath-4044.png",
+       "size": "1100x618",
+       "file": "/images/tipillustrations/05-onenotemath-4044.webp",
+       "wh": [
+        1100,
+        618
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Illustrating how to choose an accent color.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1537823863006-P7QY6MF2X3IDO18XJF2E/customaccentcolor-187_en.png",
+       "size": "1100x618",
+       "file": "/images/tipillustrations/06-customaccentcolor-187-en.png",
+       "wh": [
+        1100,
+        618
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Created as a still image for an animated tip.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1537823863273-LFSK0IJF7LZLMFAH19GP/onenotenotes-4040.png",
+       "size": "1100x618",
+       "file": "/images/tipillustrations/07-onenotenotes-4040.webp",
+       "wh": [
+        1100,
+        618
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Illustrating how to choose a custom resume template in Microsoft Word.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1537823863679-WMEKB9JV3B6T3LWLCAEW/writeresumeworthmettle-4019_en.png",
+       "size": "1100x618",
+       "file": "/images/tipillustrations/08-writeresumeworthmettle-4019-en.webp",
+       "wh": [
+        1100,
+        618
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Illustrating how to use a picture as your desktop background.</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1537823863378-PEG32ETS08TX00PJ8XWD/picturebackground-1_en.png",
+       "size": "1100x618",
+       "file": "/images/tipillustrations/09-picturebackground-1-en.webp",
+       "wh": [
+        1100,
+        618
+       ]
+      }
+     ],
+     "thumb_file": "/images/tipillustrations/thumb-tipsapp.webp",
+     "thumb_wh": [
+      1258,
+      769
+     ]
+    }
+   ]
+  },
+  "fun": {
+   "title": "Personal Illustration Projects",
+   "description": "<p>Personal projects by David Hose, including vector illustrations and a cycling team kit design.</p>",
+   "projects": [
+    {
+     "slug": "sony-a7iii-vector-illustration",
+     "title": "Sony A7iii Vector Illustration",
+     "description": "<p>I enjoy translating visual references into polished vector artwork. For this piece, I started with a monoline sketch, then built it into a full-color illustration in Adobe Illustrator.</p>",
+     "thumb": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1594744046187-8T8B7S9SPWX6NC0ZOXEV/01c_SonyA7iii_Color.png",
+     "thumb_size": "750x600",
+     "items": [
+      {
+       "title": "",
+       "body": "<p>Vector Illustration: Sony A7iii - Monoline </p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1594743262537-NTVM18E7NM3KDZTTK8CO/01a_SonyA7iii_Monoline.png",
+       "size": "750x600",
+       "file": "/images/sony-a7iii-vector-illustration/01-sonya7iii-monoline.webp",
+       "wh": [
+        750,
+        600
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1594743671930-ESUPFZG6Y2SE7ST9YOSL/01b_SonyA7iii_MonolineColor.png",
+       "size": "750x600",
+       "file": "/images/sony-a7iii-vector-illustration/02-sonya7iii-monolinecolor.png",
+       "wh": [
+        750,
+        600
+       ]
+      },
+      {
+       "title": "",
+       "body": "<p>Vector Illustration: Sony A7iii - Color</p>",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1594743262905-EP2SKIN0G0I3GZBH42V2/01b_SonyA7iii_Color.png",
+       "size": "750x600",
+       "file": "/images/sony-a7iii-vector-illustration/03-sonya7iii-color.webp",
+       "wh": [
+        750,
+        600
+       ]
+      }
+     ],
+     "thumb_file": "/images/sony-a7iii-vector-illustration/thumb-sonya7iii-color.png",
+     "thumb_wh": [
+      750,
+      600
+     ]
+    },
+    {
+     "slug": "ubc-team-kit",
+     "title": "UBC Team Kit",
+     "description": "<p>A fresh look for the 2026 race season. Union Bay Cycling’s updated kit brings a modern edge to the team’s identity, pairing bold diagonal color blocks in magenta, coral, and cyan with a sleek black base. The “Movement Mortgage” mark takes center stage across the jersey, while sponsor details are integrated along the sleeves and trim—creating a cohesive design that puts the team and its partners in the spotlight from start line to finish.</p>",
+     "thumb": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790605823990-BFP67IMDOGPNP8S4GA7T/02_Front.png",
+     "thumb_size": "679x679",
+     "items": [
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790605823990-BFP67IMDOGPNP8S4GA7T/02_Front.png",
+       "size": "679x679",
+       "file": "/images/ubc-team-kit/01-front.webp",
+       "wh": [
+        679,
+        679
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790605823987-05W8QLDPRALVH2BRG05N/03_Back.png",
+       "size": "679x679",
+       "file": "/images/ubc-team-kit/02-back.webp",
+       "wh": [
+        679,
+        679
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790605825143-PJ3O0PK9NZ1Z1SY222FN/04_Bibs.png",
+       "size": "679x679",
+       "file": "/images/ubc-team-kit/03-bibs.webp",
+       "wh": [
+        679,
+        679
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790605826402-GQ7CCC6TQ3EYL8TWJLPG/05_Jersey-Front.png",
+       "size": "1724x967",
+       "file": "/images/ubc-team-kit/04-jersey-front.webp",
+       "wh": [
+        1724,
+        967
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790605827390-40IA2RWWFD630MDTPAG2/06_Jersery-Back.png",
+       "size": "1744x949",
+       "file": "/images/ubc-team-kit/05-jersery-back.webp",
+       "wh": [
+        1744,
+        949
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790605828559-E2X7U368N50AUM04UD6B/07_bibs.png",
+       "size": "2170x995",
+       "file": "/images/ubc-team-kit/06-bibs.webp",
+       "wh": [
+        2000,
+        917
+       ]
+      }
+     ],
+     "thumb_file": "/images/ubc-team-kit/thumb-front.webp",
+     "thumb_wh": [
+      679,
+      679
+     ]
+    },
+    {
+     "slug": "beach",
+     "title": "Beach",
+     "description": "<p>The coast is where I feel most connected to nature — open water, shifting light, and endless texture in the sand and waves.</p>",
+     "thumb": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790542854799-DNPZ40I6GOASQANZ99NL/_DSC0201.JPG",
+     "thumb_size": "1670x1113",
+     "items": [
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790542854799-DNPZ40I6GOASQANZ99NL/_DSC0201.JPG",
+       "size": "1670x1113",
+       "file": "/images/beach/01-dsc0201.jpg",
+       "wh": [
+        1670,
+        1113
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790542854764-DKMNN8NJWX5741WIUSLS/2FE37670-88A0-4826-9DCE-6A20A5572F1D.JPG",
+       "size": "1484x1113",
+       "file": "/images/beach/02-2fe37670-88a0-4826-9dce-6a20a5572f1d.webp",
+       "wh": [
+        1484,
+        1113
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790542856620-4XP9157045XXOOWL4U26/DSC03559.JPG",
+       "size": "1200x800",
+       "file": "/images/beach/03-dsc03559.webp",
+       "wh": [
+        1200,
+        800
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790542858032-ZHHD31AFIGNON6C7Z8GL/DSC03775.JPG",
+       "size": "1200x800",
+       "file": "/images/beach/04-dsc03775.webp",
+       "wh": [
+        1200,
+        800
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790542858649-FZTEQJ5HPR79SGOLDRSN/IMG_0314.JPG",
+       "size": "1670x1113",
+       "file": "/images/beach/05-img-0314.webp",
+       "wh": [
+        1670,
+        1113
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790542859836-SRPYQVZ9BP4HHZZ9IX9D/IMG_3963.jpg",
+       "size": "1484x1113",
+       "file": "/images/beach/06-img-3963.webp",
+       "wh": [
+        1484,
+        1113
+       ]
+      }
+     ],
+     "thumb_file": "/images/beach/thumb-dsc0201.webp",
+     "thumb_wh": [
+      1670,
+      1113
+     ]
+    },
+    {
+     "slug": "clouds",
+     "title": "Clouds",
+     "description": "<p>Clouds are always changing, and that's what draws me to them. Photographing the sky is a simple way to stay tuned in to nature.</p>",
+     "thumb": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790542877713-Q90AZ1LIRFCZNB0RB7RE/IMG_0157.jpg",
+     "thumb_size": "835x1113",
+     "items": [
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790542877713-Q90AZ1LIRFCZNB0RB7RE/IMG_0157.jpg",
+       "size": "835x1113",
+       "file": "/images/clouds/01-img-0157.webp",
+       "wh": [
+        835,
+        1113
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790542878027-4FS8TW08IELOBWILIAYV/IMG_0158.jpg",
+       "size": "1484x1113",
+       "file": "/images/clouds/02-img-0158.webp",
+       "wh": [
+        1484,
+        1113
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790542879335-IZMJD6C1QHW2G8BDK1C3/IMG_0949.jpg",
+       "size": "1484x1113",
+       "file": "/images/clouds/03-img-0949.jpg",
+       "wh": [
+        1484,
+        1113
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790542879614-OPJM6M1U151Z5K0UZV7N/IMG_2028.jpg",
+       "size": "1484x1113",
+       "file": "/images/clouds/04-img-2028.webp",
+       "wh": [
+        1484,
+        1113
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790542880659-2MZZQQWFFMHE0P5UVMTR/IMG_2635.jpg",
+       "size": "1484x1113",
+       "file": "/images/clouds/05-img-2635.webp",
+       "wh": [
+        1484,
+        1113
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790542881001-1WY5S0WAQNRBGX4AVDGF/IMG_2742.jpg",
+       "size": "1484x1113",
+       "file": "/images/clouds/06-img-2742.webp",
+       "wh": [
+        1484,
+        1113
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790542882079-J2DHSJYN1BQE6CUIOE4K/IMG_3606.jpg",
+       "size": "835x1113",
+       "file": "/images/clouds/07-img-3606.jpg",
+       "wh": [
+        835,
+        1113
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790542883291-BFQSVITL633C6HVOSUDM/IMG_6508.jpg",
+       "size": "1484x1113",
+       "file": "/images/clouds/08-img-6508.webp",
+       "wh": [
+        1484,
+        1113
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790542921237-7YL2R2VF7YY694PQSYX4/IMG_2940.jpg",
+       "size": "835x1113",
+       "file": "/images/clouds/09-img-2940.webp",
+       "wh": [
+        835,
+        1113
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790542883730-G41Q9AF6PT8IWZZTPI3F/IMG_6875.jpg",
+       "size": "1484x1113",
+       "file": "/images/clouds/10-img-6875.webp",
+       "wh": [
+        1484,
+        1113
+       ]
+      }
+     ],
+     "thumb_file": "/images/clouds/thumb-img-0157.webp",
+     "thumb_wh": [
+      835,
+      1113
+     ]
+    },
+    {
+     "slug": "night",
+     "title": "Night",
+     "description": "<p>Nature doesn't stop being interesting after dark. I like capturing what's easy to miss — stars, shadows, and quiet landscapes at night.</p>",
+     "thumb": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790542950341-RL3TD6R963EOR2UJJXHB/_DSC1639.jpg",
+     "thumb_size": "1484x1113",
+     "items": [
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790542950341-RL3TD6R963EOR2UJJXHB/_DSC1639.jpg",
+       "size": "1484x1113",
+       "file": "/images/night/01-dsc1639.jpg",
+       "wh": [
+        1484,
+        1113
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790542951252-T3E710HI41RFFDKN1QV7/_DSC1640.JPG",
+       "size": "1200x800",
+       "file": "/images/night/02-dsc1640.webp",
+       "wh": [
+        1200,
+        800
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790542951405-S0B15RY0MFT3LQQ9GO8T/_DSC4465+-+Copy.JPG",
+       "size": "1000x667",
+       "file": "/images/night/03-dsc4465-copy.webp",
+       "wh": [
+        1000,
+        667
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790542952374-7GTS8NGODO4YCO6MLES4/_DSC4587.JPG",
+       "size": "853x853",
+       "file": "/images/night/04-dsc4587.webp",
+       "wh": [
+        853,
+        853
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790542952710-5EQDRNT1XH80KQ3ZS3NM/_DSC4645.JPG",
+       "size": "1670x1113",
+       "file": "/images/night/05-dsc4645.webp",
+       "wh": [
+        1670,
+        1113
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790542953355-67Z03ULQW5WN44YTPOFA/_DSC4839.JPG",
+       "size": "1670x1113",
+       "file": "/images/night/06-dsc4839.webp",
+       "wh": [
+        1670,
+        1113
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790542953721-9DFQD7N9A9QKKE4JX8B3/7DC1A670-DD49-49BA-B0E9-31EA505AA642.jpg",
+       "size": "890x1113",
+       "file": "/images/night/07-7dc1a670-dd49-49ba-b0e9-31ea505aa642.jpg",
+       "wh": [
+        890,
+        1113
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790542954663-BCN7J5QCX9Q3GXUUQ6IC/020.JPG",
+       "size": "1670x1113",
+       "file": "/images/night/08-020.webp",
+       "wh": [
+        1670,
+        1113
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790542955777-ML5VYKBETBHRXZ6781AU/028.JPG",
+       "size": "1670x1113",
+       "file": "/images/night/09-028.webp",
+       "wh": [
+        1670,
+        1113
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790542956828-7PBNRJKBO8WHADSQSBJG/IMG_0903.JPG",
+       "size": "1200x800",
+       "file": "/images/night/10-img-0903.webp",
+       "wh": [
+        1200,
+        800
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790542957218-AORILHZ4STX8WFS9H26K/IMG_7168.jpg",
+       "size": "1484x1113",
+       "file": "/images/night/11-img-7168.webp",
+       "wh": [
+        1484,
+        1113
+       ]
+      }
+     ],
+     "thumb_file": "/images/night/thumb-dsc1639.webp",
+     "thumb_wh": [
+      1484,
+      1113
+     ]
+    },
+    {
+     "slug": "sunset",
+     "title": "Sunset",
+     "description": "<p>Sunsets are a daily reminder of how beautiful nature can be. I photograph them to hold onto that moment a little longer.</p>",
+     "thumb": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790543011859-9BA8QBCDVMSPWUHLQV2S/DSC03907.JPG",
+     "thumb_size": "720x960",
+     "items": [
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790543011859-9BA8QBCDVMSPWUHLQV2S/DSC03907.JPG",
+       "size": "720x960",
+       "file": "/images/sunset/01-dsc03907.jpg",
+       "wh": [
+        720,
+        960
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790543012424-D8V0XCWA25N0VT5F9NDW/DSC03908.JPG",
+       "size": "1200x800",
+       "file": "/images/sunset/02-dsc03908.webp",
+       "wh": [
+        1200,
+        800
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790543013440-486L3VLTSBIADNKSUQKQ/DSC03920.JPG",
+       "size": "1200x800",
+       "file": "/images/sunset/03-dsc03920.webp",
+       "wh": [
+        1200,
+        800
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790543014364-LU30QX5GAAZ5UIVW5Q4T/DSC03923.JPG",
+       "size": "1200x800",
+       "file": "/images/sunset/04-dsc03923.webp",
+       "wh": [
+        1200,
+        800
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790543015108-NUG99LZHBXS2CEDSXH3P/DSC04342.JPG",
+       "size": "1200x800",
+       "file": "/images/sunset/05-dsc04342.webp",
+       "wh": [
+        1200,
+        800
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790543016074-20MER2C9GW0PG5B2E2KZ/DSC04410.JPG",
+       "size": "1200x800",
+       "file": "/images/sunset/06-dsc04410.webp",
+       "wh": [
+        1200,
+        800
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790543017521-NIV55L954VPM8FKNTFAR/IMG_0464.JPG",
+       "size": "1595x1063",
+       "file": "/images/sunset/07-img-0464.jpg",
+       "wh": [
+        1595,
+        1063
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790543018955-RG8Z1WSYI81GQCXC4BR3/IMG_3579.JPG",
+       "size": "1484x1113",
+       "file": "/images/sunset/08-img-3579.webp",
+       "wh": [
+        1484,
+        1113
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790543038612-S581ZRB0GLASCFUQZYQF/IMG_0206+%281%29.JPG",
+       "size": "742x1113",
+       "file": "/images/sunset/09-img-0206-1-.webp",
+       "wh": [
+        742,
+        1113
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790543019306-XA328ULA5E3PKSHPTHV1/IMG_3778.jpg",
+       "size": "1484x1113",
+       "file": "/images/sunset/10-img-3778.webp",
+       "wh": [
+        1484,
+        1113
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790543020733-TNXC77DGTJ2NAWZSBNO0/IMG_7983.jpg",
+       "size": "1484x1113",
+       "file": "/images/sunset/11-img-7983.webp",
+       "wh": [
+        1484,
+        1113
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790543021254-KH5XT85SAWXJVWY4UHYP/IMG_8030.jpg",
+       "size": "1484x1113",
+       "file": "/images/sunset/12-img-8030.webp",
+       "wh": [
+        1484,
+        1113
+       ]
+      },
+      {
+       "title": "",
+       "body": "",
+       "img": "https://images.squarespace-cdn.com/content/v1/5ba6a9fd29f2cc1f8a920e41/1790543017768-IBROHWEI1LHG4WXR57FH/IMG_2657.jpg",
+       "size": "1484x1113",
+       "file": "/images/sunset/13-img-2657.webp",
+       "wh": [
+        1484,
+        1113
+       ]
+      }
+     ],
+     "thumb_file": "/images/sunset/thumb-dsc03907.webp",
+     "thumb_wh": [
+      720,
+      960
+     ]
+    }
+   ]
+  }
+ }
+}
