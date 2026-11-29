@@ -1,6 +1,6 @@
 # davidhose.com
 
-The portfolio site of David Hose, visual designer and illustrator. It is a plain static site, hosted on Cloudflare Pages.
+The portfolio site of David Hose, visual designer and illustrator. It is a plain static site, hosted on Cloudflare.
 
 ## How it's organized
 
@@ -18,11 +18,9 @@ You don't need to edit code. Ask Claude something like "add a new project called
 
 If you edit anything by hand, edit `content.json` (or `site/css/style.css` for styling) rather than the HTML pages, because `build.py` rewrites the HTML pages each time it runs. The About page text lives in `tools/build.py`.
 
-## Cloudflare Pages settings
+## Cloudflare settings
 
-- Framework preset: None
-- Build command: (leave empty)
-- Build output directory: `site`
+The site runs on Cloudflare Workers (static assets). `wrangler.jsonc` tells Cloudflare to publish the `site/` folder. Every push to `main` deploys automatically.
 
 ## Old links
 
