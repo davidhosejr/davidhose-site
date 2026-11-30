@@ -4,6 +4,11 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'site')
 d = json.load(open(sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), 'content.json')))
 E = html.escape
 
+# Small line icons (24x24, drawn with the text colour)
+ICON_MAIL = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg>'
+ICON_LINKEDIN = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V17M8 7.25v.01M12 17v-6.5M12 13.5c0-1.8 1.2-3 2.75-3S17 11.5 17 13.5V17"/></svg>'
+ICON_INSTAGRAM = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.25 6.75v.01"/></svg>'
+
 
 def paras(h):
     h = (h or '').replace('<br>', '</p><p>')
@@ -65,10 +70,10 @@ def page(title, desc, active, body, path):
 
 <footer class="site-footer">
   <span>&copy; David Hose</span>
-  <nav>
-    <a href="https://www.linkedin.com/in/david-hose-41046a10" target="_blank" rel="noopener">LinkedIn</a>
-    <a href="https://instagram.com/davidhose333" target="_blank" rel="noopener">Instagram</a>
-    <a href="mailto:david_hose@comcast.net">Email</a>
+  <nav class="social">
+    <a href="https://www.linkedin.com/in/david-hose-41046a10" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">{ICON_LINKEDIN}</a>
+    <a href="https://instagram.com/davidhose333" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">{ICON_INSTAGRAM}</a>
+    <a href="mailto:david_hose@comcast.net" aria-label="Email" title="Email">{ICON_MAIL}</a>
   </nav>
 </footer>
 
@@ -192,8 +197,11 @@ about_body = '''<div class="about">
     <p>Outside of work, I ride with a local race team, spend quality time with my family, and cook a mean chili.</p>
     <div class="contact">
       <h2>Contact</h2>
-      <p><a href="mailto:david_hose@comcast.net">david_hose@comcast.net</a></p>
-      <p><a href="https://www.linkedin.com/in/david-hose-41046a10" target="_blank" rel="noopener">LinkedIn</a> &nbsp;·&nbsp; <a href="https://instagram.com/davidhose333" target="_blank" rel="noopener">Instagram</a></p>
+      <ul class="contact-list">
+        <li>''' + ICON_MAIL + '''<a href="mailto:david_hose@comcast.net">david_hose@comcast.net</a></li>
+        <li>''' + ICON_LINKEDIN + '''<a href="https://www.linkedin.com/in/david-hose-41046a10" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li>''' + ICON_INSTAGRAM + '''<a href="https://instagram.com/davidhose333" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
     </div>
   </div>
 </div>'''

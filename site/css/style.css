@@ -89,7 +89,7 @@ p a, .text a { text-decoration: underline; text-underline-offset: 3px; text-deco
 /* ---------- Page intro ---------- */
 
 .intro { margin-bottom: clamp(40px, 6vw, 72px); max-width: 640px; }
-.intro h1 { font-size: clamp(28px, 3.4vw, 40px); font-weight: 500; letter-spacing: -0.02em; line-height: 1.15; margin: 0; }
+.intro h1 { font-size: 36px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.15; margin: 0; }
 .intro p { color: var(--muted); margin: 12px 0 0; }
 
 /* ---------- Project grid (Work + Fun) ---------- */
@@ -129,7 +129,7 @@ p a, .text a { text-decoration: underline; text-underline-offset: 3px; text-deco
   gap: clamp(32px, 6vw, 96px);
   margin-bottom: clamp(56px, 8vw, 112px);
 }
-.project-head h1 { font-size: clamp(30px, 3.6vw, 48px); font-weight: 500; letter-spacing: -0.025em; line-height: 1.1; margin: 0 0 28px; }
+.project-head h1 { font-size: 36px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.15; margin: 0 0 28px; }
 
 .facts { display: grid; grid-template-columns: auto 1fr; gap: 6px 24px; margin: 0; font-size: 15px; }
 .facts dt { color: var(--muted); }
@@ -186,9 +186,8 @@ p a, .text a { text-decoration: underline; text-underline-offset: 3px; text-deco
   align-items: start;
 }
 .about img { width: 100%; max-width: 392px; border-radius: 2px; }
-.about h1 { font-size: clamp(30px, 3.6vw, 48px); font-weight: 500; letter-spacing: -0.025em; line-height: 1.1; margin: 0 0 28px; }
-.about p { margin: 0 0 18px; max-width: 60ch; }
-.about p:first-of-type { font-size: 20px; line-height: 1.5; }
+.about h1 { font-size: 36px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.15; margin: 0 0 28px; }
+.about p { margin: 0 0 18px; max-width: 60ch; font-size: 17px; }
 .about strong { font-weight: 600; }
 
 /* ---------- Footer ---------- */
@@ -205,13 +204,15 @@ p a, .text a { text-decoration: underline; text-underline-offset: 3px; text-deco
   font-size: 14px;
   color: var(--muted);
 }
-.site-footer nav { display: flex; gap: 24px; }
+.site-footer nav { display: flex; gap: 20px; align-items: center; }
+.site-footer .social a { display: inline-flex; padding: 4px; margin: -4px; }
 .site-footer a:hover { color: var(--ink); }
 
 /* ---------- Small screens ---------- */
 
 @media (max-width: 760px) {
   body { font-size: 16px; }
+  .intro h1, .project-head h1, .about h1 { font-size: 30px; }
   .grid { grid-template-columns: 1fr; }
   .project-head, .about { grid-template-columns: 1fr; }
   .figures.photos { columns: 1; }
@@ -223,5 +224,10 @@ p a, .text a { text-decoration: underline; text-underline-offset: 3px; text-deco
 /* ---------- About: contact ---------- */
 .about .contact { margin-top: 40px; padding-top: 28px; border-top: 1px solid var(--line); }
 .about .contact h2 { font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; }
-.about .contact p { margin: 0 0 6px; font-size: 17px; }
+.about .contact-list { list-style: none; margin: 0; padding: 0; font-size: 17px; }
+.about .contact-list li { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+.about .contact-list .icon { color: var(--muted); }
 .about .contact a { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+
+/* ---------- Icons ---------- */
+.icon { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
