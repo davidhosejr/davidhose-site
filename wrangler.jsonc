@@ -1,4 +1,5 @@
-// Cloudflare settings: publish the site/ folder as a static website.
+// Cloudflare settings: publish the site/ folder as a static website
+// at davidhose.com and www.davidhose.com.
 {
   "name": "davidhose-site",
   "compatibility_date": "2026-11-01",
@@ -6,5 +7,9 @@
     "directory": "./site",
     "not_found_handling": "404-page",
     "html_handling": "auto-trailing-slash"
-  }
+  },
+  "routes": [
+    { "pattern": "davidhose.com", "custom_domain": true },
+    { "pattern": "www.davidhose.com", "custom_domain": true }
+  ]
 }
