@@ -189,7 +189,7 @@ about_body = '''<div class="about">
   <img src="/images/david-hose-portrait-2.webp" width="392" height="393" alt="David Hose">
   <div>
     <h1>Hello, I’m David</h1>
-    <p>I’m a Seattle-based visual designer and illustrator who creates product icons and icon systems that are clear, consistent, and carefully crafted. I’m passionate about the craft of iconography, and I love the challenge of making a small symbol say exactly the right thing.</p>
+    <p>I’m a Seattle-based visual designer and illustrator who creates product icons and icon systems that are clear, consistent, and thoughtfully designed. I’m passionate about the craft of iconography, and I love the challenge of making a small symbol say exactly the right thing.</p>
     <p><strong>Systems.</strong> I audit, define, and maintain icon libraries at scale, including a set of more than 4,500 icons. I write the guidelines that keep a large set coherent.</p>
     <p><strong>Craft.</strong> I design for pixel precision and optimize each icon across sizes, from first sketch to production-ready assets. Every detail matters to me, and I never tire of refining a form until it feels right.</p>
     <p><strong>Collaboration.</strong> I work closely with product teams, engineers, and stakeholders to make products feel clear and friendly.</p>
