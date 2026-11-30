@@ -181,7 +181,7 @@ for section, key in [(home, 'work'), (fun, 'fun')]:
 
 # About
 about_body = '''<div class="about">
-  <img src="/images/david-hose-portrait.webp" width="392" height="393" alt="David Hose">
+  <img src="/images/david-hose-portrait-2.webp" width="392" height="393" alt="David Hose">
   <div>
     <h1>Hello, I’m David</h1>
     <p>I’m a Seattle-based visual designer and illustrator who creates product icons and icon systems that are clear, consistent, and carefully crafted. I’m passionate about the craft of iconography, and I love the challenge of making a small symbol say exactly the right thing.</p>
