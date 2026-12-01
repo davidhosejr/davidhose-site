@@ -29,7 +29,9 @@
 
   function place() {
     queued = false;
-    el.style.transform = 'translate3d(' + x + 'px,' + y + 'px,0)';
+    // left/top (not a 3D transform) keeps the shapes drawn as sharp vectors
+    el.style.left = x + 'px';
+    el.style.top = y + 'px';
   }
 
   document.addEventListener('mousemove', function (e) {
