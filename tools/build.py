@@ -49,6 +49,10 @@ def page(title, desc, active, body, path):
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.davidhose.com{path}">
+<meta property="og:image" content="https://www.davidhose.com/images/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.png">
 <link rel="preload" href="/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/style.css">
@@ -101,7 +105,7 @@ def dims(wh):
     return f' width="{wh[0]}" height="{wh[1]}"' if wh else ''
 
 
-def grid(projects, photo):
+def grid(projects, photo, heading):
     cards = []
     for i, p in enumerate(projects):
         meta = client_of(p)
@@ -111,7 +115,9 @@ def grid(projects, photo):
     <h2 class="card-title">{E(p['title'])}</h2>{f"""
     <p class="card-meta">{E(meta)}</p>""" if meta else ''}
   </a>''')
-    return '<div class="grid">\n' + '\n'.join(cards) + '\n</div>'
+    # The page title is hidden on screen (the nav already shows where you are)
+    # but read by screen readers and search engines.
+    return f'<h1 class="visually-hidden">{E(heading)}</h1>\n<div class="grid">\n' + '\n'.join(cards) + '\n</div>'
 
 
 PHOTO_SETS = {'beach', 'clouds', 'night', 'sunset', 'ubc-team-kit'}
@@ -123,11 +129,11 @@ home_desc = paras(home['description'])[0]
 
 # Work (home page)
 write('/', page('David Hose | Visual Designer & Illustrator, Seattle', home_desc, 'work',
-                 grid(home['projects'], is_photo), '/'))
+                 grid(home['projects'], is_photo, 'Work'), '/'))
 
 # Fun
 fun_desc = paras(fun['description'])[0]
-write('/personal/', page('Personal | David Hose', fun_desc, 'fun', grid(fun['projects'], is_photo), '/personal/'))
+write('/personal/', page('Personal | David Hose', fun_desc, 'fun', grid(fun['projects'], is_photo, 'Personal projects'), '/personal/'))
 
 # Project pages
 for section, key in [(home, 'work'), (fun, 'fun')]:
