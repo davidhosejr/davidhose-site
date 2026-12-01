@@ -231,3 +231,52 @@ p a, .text a { text-decoration: underline; text-underline-offset: 3px; text-deco
 
 /* ---------- Icons ---------- */
 .icon { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ---------- Custom cursor ----------
+   Turned on by /js/cursor.js on mouse/trackpad devices only.
+   Touch screens keep their normal behavior. */
+.has-cursor, .has-cursor * { cursor: none !important; }
+.has-cursor input, .has-cursor textarea, .has-cursor select,
+.has-cursor [contenteditable="true"] { cursor: auto !important; }
+
+.cursor {
+  --cursor-color: #231f20;
+  --cursor-speed: 280ms;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 2147483647;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  color: var(--cursor-color);
+}
+.cursor svg {
+  position: absolute;
+  display: block;
+  transition: transform var(--cursor-speed) cubic-bezier(.3, 1.4, .5, 1),
+              opacity calc(var(--cursor-speed) * .6) ease;
+}
+/* Centered on the pointer: the hotspot is the middle of each shape. */
+.cursor-dot { left: -12px; top: -12px; }
+.cursor-eye { left: -24px; top: -24px; transform: scale(0); opacity: 0; }
+
+/* Before the mouse first moves, and outside the window */
+.cursor:not([data-state]) svg,
+.cursor[data-state="hidden"] svg { transform: scale(0); opacity: 0; }
+
+/* Over text links: the dot shrinks so the words stay readable */
+.cursor[data-state="link"] .cursor-dot { transform: scale(.5); }
+
+/* Over clickable images: the dot shrinks away and the eye grows in */
+.cursor[data-state="image"] .cursor-dot { transform: scale(0); opacity: 0; }
+.cursor[data-state="image"] .cursor-eye { transform: scale(1); opacity: 1; }
+
+/* A small squeeze on click */
+.cursor.is-down .cursor-dot { transform: scale(.8); }
+.cursor.is-down[data-state="link"] .cursor-dot { transform: scale(.4); }
+.cursor.is-down[data-state="image"] .cursor-eye { transform: scale(.9); }
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor svg { transition: none; }
+}

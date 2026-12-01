@@ -52,6 +52,7 @@ def page(title, desc, active, body, path):
 <link rel="icon" href="/favicon.png">
 <link rel="preload" href="/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/style.css">
+<script src="/js/cursor.js" defer></script>
 </head>
 <body>
 <div class="wrap">
