@@ -20,6 +20,7 @@
 }
 
 :root {
+  --radius: 8px;            /* rounded corners on every image */
   --ink: #141414;
   --muted: #74726d;
   --line: #e7e5e1;
@@ -108,6 +109,8 @@ p a, .text a { text-decoration: underline; text-underline-offset: 3px; text-deco
   display: flex;
   align-items: center;
   justify-content: center;
+  border-radius: var(--radius);
+  isolation: isolate;        /* keeps the corners rounded while the image zooms on hover (Safari) */
 }
 .card-media img {
   width: 100%;
@@ -147,7 +150,7 @@ p a, .text a { text-decoration: underline; text-underline-offset: 3px; text-deco
   margin: 0 auto;
 }
 .figures figure { margin: 0; }
-.figures img { width: 100%; }
+.figures img { width: 100%; border-radius: var(--radius); }
 .figures figcaption { margin: 16px auto 0; font-size: 14px; color: var(--muted); max-width: 60ch; text-align: center; }
 
 .crumb { display: inline-block; font-size: 14px; color: var(--muted); margin-bottom: 28px; }
@@ -171,7 +174,7 @@ p a, .text a { text-decoration: underline; text-underline-offset: 3px; text-deco
 }
 .pager .prev, .pager .next { display: flex; flex-direction: column; gap: 2px; }
 .pager .next { text-align: right; align-items: flex-end; }
-.pager img { width: 160px; aspect-ratio: 4 / 3; object-fit: contain; margin-bottom: 10px; }
+.pager img { width: auto; height: auto; max-width: 160px; max-height: 120px; margin-bottom: 10px; border-radius: var(--radius); } /* sized to the image itself so the rounded corners land on the picture */
 .pager span { color: var(--muted); font-size: 13px; }
 .pager strong { font-weight: 500; }
 .pager a:hover strong, .pager .all:hover { text-decoration: underline; text-underline-offset: 3px; }
@@ -185,7 +188,7 @@ p a, .text a { text-decoration: underline; text-underline-offset: 3px; text-deco
   gap: clamp(32px, 7vw, 112px);
   align-items: start;
 }
-.about img { width: 100%; max-width: 392px; border-radius: 2px; }
+.about img { width: 100%; max-width: 392px; border-radius: var(--radius); }
 .about h1 { font-size: 32px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.15; margin: 0 0 28px; }
 .about p { margin: 0 0 18px; max-width: 60ch; font-size: 17px; }
 .about strong { font-weight: 600; }
