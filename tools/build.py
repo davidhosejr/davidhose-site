@@ -101,7 +101,7 @@ def dims(wh):
     return f' width="{wh[0]}" height="{wh[1]}"' if wh else ''
 
 
-def grid(projects, photo):
+def grid(projects, photo, heading):
     cards = []
     for i, p in enumerate(projects):
         meta = client_of(p)
@@ -111,7 +111,9 @@ def grid(projects, photo):
     <h2 class="card-title">{E(p['title'])}</h2>{f"""
     <p class="card-meta">{E(meta)}</p>""" if meta else ''}
   </a>''')
-    return '<div class="grid">\n' + '\n'.join(cards) + '\n</div>'
+    # The page title is hidden on screen (the nav already shows where you are)
+    # but read by screen readers and search engines.
+    return f'<h1 class="visually-hidden">{E(heading)}</h1>\n<div class="grid">\n' + '\n'.join(cards) + '\n</div>'
 
 
 PHOTO_SETS = {'beach', 'clouds', 'night', 'sunset', 'ubc-team-kit'}
@@ -123,11 +125,11 @@ home_desc = paras(home['description'])[0]
 
 # Work (home page)
 write('/', page('David Hose | Visual Designer & Illustrator, Seattle', home_desc, 'work',
-                 grid(home['projects'], is_photo), '/'))
+                 grid(home['projects'], is_photo, 'Work'), '/'))
 
 # Fun
 fun_desc = paras(fun['description'])[0]
-write('/personal/', page('Personal | David Hose', fun_desc, 'fun', grid(fun['projects'], is_photo), '/personal/'))
+write('/personal/', page('Personal | David Hose', fun_desc, 'fun', grid(fun['projects'], is_photo, 'Personal projects'), '/personal/'))
 
 # Project pages
 for section, key in [(home, 'work'), (fun, 'fun')]:
