@@ -30,8 +30,10 @@
   function place() {
     queued = false;
     // left/top (not a 3D transform) keeps the shapes drawn as sharp vectors
-    el.style.left = x + 'px';
-    el.style.top = y + 'px';
+    // Snap to whole screen pixels so edges never fall between pixels on scaled displays.
+    var r = window.devicePixelRatio || 1;
+    el.style.left = Math.round(x * r) / r + 'px';
+    el.style.top = Math.round(y * r) / r + 'px';
   }
 
   document.addEventListener('mousemove', function (e) {

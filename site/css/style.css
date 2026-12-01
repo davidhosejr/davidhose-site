@@ -254,28 +254,36 @@ p a, .text a { text-decoration: underline; text-underline-offset: 3px; text-deco
   color: var(--cursor-color);
   mix-blend-mode: difference;
 }
+/* Each shape is resized (not scaled), so it is redrawn as a sharp vector
+   at every step instead of stretching a bitmap. --s is the drawn size. */
 .cursor svg {
+  --s: 0px;
   position: absolute;
   display: block;
+  width: var(--s);
+  height: var(--s);
+  /* Centered on the pointer: the hotspot is the middle of each shape. */
+  left: calc(var(--s) / -2);
+  top: calc(var(--s) / -2);
   shape-rendering: geometricPrecision;
-  transition: transform var(--cursor-speed) cubic-bezier(.3, 1.4, .5, 1),
-              opacity calc(var(--cursor-speed) * .6) ease;
+  transition-property: width, height, left, top, opacity;
+  transition-duration: var(--cursor-speed), var(--cursor-speed), var(--cursor-speed), var(--cursor-speed), calc(var(--cursor-speed) * .6);
+  transition-timing-function: cubic-bezier(.3, 1.4, .5, 1), cubic-bezier(.3, 1.4, .5, 1), cubic-bezier(.3, 1.4, .5, 1), cubic-bezier(.3, 1.4, .5, 1), ease;
 }
-/* Centered on the pointer: the hotspot is the middle of each shape. */
-.cursor-dot { left: -8px; top: -8px; }
-.cursor-eye { left: -16px; top: -16px; transform: scale(0); opacity: 0; }
+.cursor .cursor-dot { --s: 16px; }
+.cursor .cursor-eye { opacity: 0; }
 
 /* Before the mouse first moves, and outside the window */
 .cursor:not([data-state]) svg,
-.cursor[data-state="hidden"] svg { transform: scale(0); opacity: 0; }
+.cursor[data-state="hidden"] svg { --s: 0px; opacity: 0; }
 
 /* Over clickable images: the dot shrinks away and the eye grows in */
-.cursor[data-state="image"] .cursor-dot { transform: scale(0); opacity: 0; }
-.cursor[data-state="image"] .cursor-eye { transform: none; opacity: 1; }
+.cursor[data-state="image"] .cursor-dot { --s: 0px; opacity: 0; }
+.cursor[data-state="image"] .cursor-eye { --s: 32px; opacity: 1; }
 
 /* A small squeeze on click */
-.cursor.is-down .cursor-dot { transform: scale(.8); }
-.cursor.is-down[data-state="image"] .cursor-eye { transform: scale(.9); }
+.cursor.is-down .cursor-dot { --s: 13px; }
+.cursor.is-down[data-state="image"] .cursor-eye { --s: 29px; }
 
 @media (prefers-reduced-motion: reduce) {
   .cursor svg { transition: none; }
