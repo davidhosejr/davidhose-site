@@ -29,7 +29,11 @@
 
   function place() {
     queued = false;
-    el.style.transform = 'translate3d(' + x + 'px,' + y + 'px,0)';
+    // left/top (not a 3D transform) keeps the shapes drawn as sharp vectors
+    // Snap to whole screen pixels so edges never fall between pixels on scaled displays.
+    var r = window.devicePixelRatio || 1;
+    el.style.left = Math.round(x * r) / r + 'px';
+    el.style.top = Math.round(y * r) / r + 'px';
   }
 
   document.addEventListener('mousemove', function (e) {
