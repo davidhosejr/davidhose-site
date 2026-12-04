@@ -1,4 +1,6 @@
 import json, re, html, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import seo
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'site')
 d = json.load(open(sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), 'content.json')))
@@ -32,7 +34,27 @@ def parse_desc(h):
     return parts
 
 
-def page(title, desc, active, body, path):
+PAGES = []  # every page, for sitemap.xml
+
+
+def person_ld():
+    p = seo.PERSON
+    return {
+        '@context': 'https://schema.org', '@type': 'Person', '@id': seo.SITE + '/#david',
+        'name': p['name'], 'jobTitle': p['job'], 'description': p['description'], 'url': seo.SITE + '/',
+        'image': seo.SITE + p['image'], 'email': 'mailto:' + p['email'],
+        'address': {'@type': 'PostalAddress', 'addressLocality': p['city'], 'addressRegion': p['region'], 'addressCountry': 'US'},
+        'knowsAbout': p['knows_about'], 'sameAs': p['same_as'],
+    }
+
+
+def ld_tag(data):
+    return '\n<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace('</', '<\\/') + '</script>'
+
+
+def page(title, desc, active, body, path, ld=None):
+    if path != '/404/':
+        PAGES.append(path)
     nav = ''.join(
         f'<a href="{href}"{" aria-current=\"page\"" if active == key else ""}>{label}</a>'
         for key, label, href in [('work', 'Work', '/'), ('fun', 'Personal', '/personal/'),
@@ -53,7 +75,7 @@ def page(title, desc, active, body, path):
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.png">
+<link rel="icon" href="/favicon.png">{ld_tag(ld) if ld else ""}
 <link rel="preload" href="/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/style.css">
 <script src="/js/cursor.js" defer></script>
@@ -128,12 +150,14 @@ fun = d['sections']['fun']
 home_desc = paras(home['description'])[0]
 
 # Work (home page)
-write('/', page('David Hose | Visual Designer & Illustrator, Seattle', home_desc, 'work',
-                 grid(home['projects'], is_photo, 'Work'), '/'))
+write('/', page(seo.HOME_TITLE, seo.HOME_DESC, 'work',
+                 grid(home['projects'], is_photo, 'David Hose, icon designer and illustrator: selected work'), '/',
+                 [person_ld(), {'@context': 'https://schema.org', '@type': 'WebSite', 'name': 'David Hose',
+                                'url': seo.SITE + '/', 'author': {'@id': seo.SITE + '/#david'}}]))
 
 # Fun
 fun_desc = paras(fun['description'])[0]
-write('/personal/', page('Personal | David Hose', fun_desc, 'fun', grid(fun['projects'], is_photo, 'Personal projects'), '/personal/'))
+write('/personal/', page(seo.PERSONAL_TITLE, fun_desc, 'fun', grid(fun['projects'], is_photo, 'Personal projects'), '/personal/'))
 
 # Project pages
 for section, key in [(home, 'work'), (fun, 'fun')]:
@@ -154,7 +178,7 @@ for section, key in [(home, 'work'), (fun, 'fun')]:
         figs = []
         for n, it in enumerate(p['items']):
             cap = ' '.join(paras(it['body'])) or it.get('title', '')
-            alt = cap or f"{p['title']}, image {n + 1}"
+            alt = cap or seo.ALTS.get(it['file'].split('?')[0]) or f"{p['title']}, image {n + 1}"
             figs.append(f'''  <figure>
     <img src="{it['file']}"{dims(it.get('wh'))} alt="{E(alt)}" loading="{'eager' if n < 2 else 'lazy'}">{f"""
     <figcaption>{E(cap)}</figcaption>""" if cap else ''}
@@ -189,7 +213,10 @@ for section, key in [(home, 'work'), (fun, 'fun')]:
 
 {pager}
 </article>'''
-        write(f"/{p['slug']}/", page(f"{p['title']} | David Hose", first_text[:155], key, body, f"/{p['slug']}/"))
+        write(f"/{p['slug']}/", page(f"{seo.TITLES.get(p['slug'], p['title'])} | David Hose",
+                                     seo.DESCS.get(p['slug'], first_text[:155]), key, body, f"/{p['slug']}/",
+                                     {'@context': 'https://schema.org', '@type': 'CreativeWork', 'name': p['title'],
+                                      'url': f"{seo.SITE}/{p['slug']}/", 'creator': person_ld()}))
 
 # About
 about_body = '''<div class="about">
@@ -212,10 +239,16 @@ about_body = '''<div class="about">
     </div>
   </div>
 </div>'''
-write('/about/', page('About | David Hose', 'Seattle-based icon designer creating clear, consistent product icons and icon systems at scale, from first sketch to production-ready assets.', 'about', about_body, '/about/'))
+write('/about/', page(seo.ABOUT_TITLE, seo.ABOUT_DESC, 'about', about_body, '/about/',
+      {'@context': 'https://schema.org', '@type': 'ProfilePage', 'mainEntity': person_ld()}))
 
 # 404
 write('/404/', page('Page not found | David Hose', home_desc, None,
       '<div class="intro"><h1>Page not found</h1><p>That page has moved or no longer exists. <a href="/">Back to work</a>.</p></div>', '/404/'))
 os.replace(ROOT + '/404/index.html', ROOT + '/404.html'); os.rmdir(ROOT + '/404')
+
+# Sitemap and robots.txt, so search engines find every page
+open(ROOT + '/sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    + ''.join(f'  <url><loc>{seo.SITE}{u}</loc></url>\n' for u in PAGES) + '</urlset>\n')
+open(ROOT + '/robots.txt', 'w').write(f'User-agent: *\nAllow: /\n\nSitemap: {seo.SITE}/sitemap.xml\n')
 print('ok')
