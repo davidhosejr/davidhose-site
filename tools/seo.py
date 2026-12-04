@@ -20,7 +20,7 @@ PERSON = {
 HOME_TITLE = 'David Hose | Icon Designer & Illustrator, Seattle'
 HOME_DESC = ('David Hose is a Seattle icon designer and icon specialist. Product icons, icon systems, '
              'and emoji for Microsoft Office, Windows, Visual Studio, and Azure.')
-ABOUT_DESC = ('Seattle-based icon designer and icon specialist creating clear, consistent product icons '
+ABOUT_DESC = ('Seattle icon designer and icon specialist creating clear, consistent product icons '
               'and icon systems at scale, from first sketch to production-ready assets.')
 PERSONAL_TITLE = 'Personal Projects | David Hose'
 ABOUT_TITLE = 'About David Hose | Icon Designer, Seattle'
